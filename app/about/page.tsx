@@ -1,17 +1,12 @@
+import type { Metadata } from "next";
+import AboutPage from "@/components/about/AboutPage";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description:
+    "Discover TezSar Technology, our approach to engineering, design and building meaningful digital solutions.",
+};
+
 export default function Page() {
-  return (
-    <main style={{
-      minHeight: "100vh",
-      padding: "140px 6%",
-      background: "#f3f1eb",
-      color: "#171714"
-    }}>
-      <h1 style={{ fontSize: "48px", fontWeight: 800 }}>
-        about
-      </h1>
-      <p style={{ marginTop: "20px", color: "#77746c" }}>
-        This page is under development.
-      </p>
-    </main>
-  );
+  return <AboutPage />;
 }

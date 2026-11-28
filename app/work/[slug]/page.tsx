@@ -1,18 +1,45 @@
-export default function ProjectPage() {
-  return (
-    <main
-      style={{
-        minHeight: "100vh",
-        padding: "140px 6%",
-        background: "#f3f1eb",
-        color: "#171714",
-      }}
-    >
-      <h1 style={{ fontSize: "48px", fontWeight: 800 }}>Our Projects</h1>
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import ProjectDetailPage from "@/components/work/ProjectDetailPage";
+import { featuredProjects, getProjectBySlug } from "@/lib/data/projects";
 
-      <p style={{ marginTop: "20px", color: "#77746c" }}>
-        Discover our technology projects.
-      </p>
-    </main>
-  );
+interface ProjectRouteProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export function generateStaticParams() {
+  return featuredProjects.map((project) => ({
+    slug: project.slug,
+  }));
+}
+
+export async function generateMetadata({
+  params,
+}: ProjectRouteProps): Promise<Metadata> {
+  const { slug } = await params;
+  const project = getProjectBySlug(slug);
+
+  if (!project) {
+    return {
+      title: "Project Not Found",
+    };
+  }
+
+  return {
+    title: project.title,
+    description: project.description,
+  };
+}
+
+export default async function Page({ params }: ProjectRouteProps) {
+  const { slug } = await params;
+  const project = getProjectBySlug(slug);
+
+  if (!project) {
+    notFound();
+  }
+
+  return <ProjectDetailPage project={project} />;
 }

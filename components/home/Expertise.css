@@ -1,0 +1,294 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — EXPERTISE
+========================================= */
+
+.tech-expertise {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 125px 64px 110px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-expertise-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.tech-expertise-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 70px;
+  margin-bottom: 75px;
+}
+
+.tech-expertise-heading-area {
+  max-width: 750px;
+}
+
+.tech-expertise-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  color: #8d7954;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-expertise-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-expertise-heading {
+  margin: 0;
+  color: #171714;
+  font-size: clamp(46px, 5.3vw, 74px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.13;
+}
+
+.tech-expertise-heading span {
+  color: #a98a5d;
+}
+
+.tech-expertise-intro {
+  max-width: 370px;
+  margin: 0 0 8px;
+  color: rgba(23, 23, 20, 0.58);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.95;
+}
+
+/* =========================================
+   EXPERTISE GRID
+========================================= */
+
+.tech-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid rgba(23, 23, 20, 0.16);
+  border-left: 1px solid rgba(23, 23, 20, 0.16);
+}
+
+.tech-expertise-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 270px;
+  padding: 32px;
+  border-right: 1px solid rgba(23, 23, 20, 0.16);
+  border-bottom: 1px solid rgba(23, 23, 20, 0.16);
+  transition: background 0.35s ease;
+}
+
+.tech-expertise-item:hover {
+  background: rgba(200, 169, 107, 0.08);
+}
+
+.tech-expertise-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.tech-expertise-number {
+  color: rgba(23, 23, 20, 0.35);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tech-expertise-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(169, 138, 93, 0.35);
+  border-radius: 14px;
+  background: rgba(200, 169, 107, 0.08);
+  color: #a98a5d;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tech-expertise-item:hover .tech-expertise-icon {
+  transform: translateY(-3px);
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-expertise-item-title {
+  margin: 0;
+  color: #171714;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.4;
+}
+
+.tech-expertise-item-description {
+  max-width: 340px;
+  margin: 12px 0 25px;
+  color: rgba(23, 23, 20, 0.57);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+.tech-expertise-item-line {
+  width: 35px;
+  height: 2px;
+  margin-top: auto;
+  background: #c8a96b;
+  transform-origin: left;
+  transition: width 0.35s ease;
+}
+
+.tech-expertise-item:hover .tech-expertise-item-line {
+  width: 75px;
+}
+
+/* =========================================
+   STATEMENT
+========================================= */
+
+.tech-expertise-statement {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 85px 30px 15px;
+  text-align: center;
+}
+
+.tech-expertise-statement-mark {
+  height: 55px;
+  color: #c8a96b;
+  font-family: Georgia, serif;
+  font-size: 95px;
+  line-height: 1;
+}
+
+.tech-expertise-statement p {
+  max-width: 800px;
+  margin: 20px 0 22px;
+  color: #171714;
+  font-size: clamp(23px, 3vw, 35px);
+  font-weight: 800;
+  letter-spacing: -1.3px;
+  line-height: 1.4;
+}
+
+.tech-expertise-statement p span {
+  color: #a98a5d;
+}
+
+.tech-expertise-statement-caption {
+  color: rgba(23, 23, 20, 0.42);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-expertise {
+    padding: 105px 40px 90px;
+  }
+
+  .tech-expertise-header {
+    gap: 45px;
+  }
+
+  .tech-expertise-heading {
+    font-size: clamp(44px, 5.5vw, 65px);
+    letter-spacing: -3.5px;
+  }
+
+  .tech-expertise-item {
+    padding: 26px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-expertise {
+    padding: 85px 28px 75px;
+  }
+
+  .tech-expertise-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  .tech-expertise-intro {
+    max-width: 550px;
+  }
+
+  .tech-expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tech-expertise-item {
+    min-height: 255px;
+  }
+
+  .tech-expertise-statement {
+    padding-top: 65px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-expertise {
+    padding: 75px 21px 65px;
+  }
+
+  .tech-expertise-heading {
+    font-size: clamp(39px, 10vw, 51px);
+    letter-spacing: -2.7px;
+  }
+
+  .tech-expertise-intro {
+    font-size: 12px;
+  }
+
+  .tech-expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-expertise-item {
+    min-height: 225px;
+    padding: 25px;
+  }
+
+  .tech-expertise-item-top {
+    margin-bottom: 25px;
+  }
+
+  .tech-expertise-statement {
+    padding: 55px 5px 5px;
+  }
+
+  .tech-expertise-statement p {
+    font-size: 23px;
+    letter-spacing: -0.8px;
+  }
+}

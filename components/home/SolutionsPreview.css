@@ -1,0 +1,329 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — SOLUTIONS PREVIEW
+========================================= */
+
+.tech-solutions-preview {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 125px 64px 105px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-solutions-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.tech-solutions-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 65px;
+}
+
+.tech-solutions-heading-area {
+  max-width: 800px;
+}
+
+.tech-solutions-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  color: #c8a96b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-solutions-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-solutions-heading {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: clamp(45px, 5vw, 70px);
+  font-weight: 800;
+  letter-spacing: -3.8px;
+  line-height: 1.15;
+}
+
+.tech-solutions-heading span {
+  color: #c8a96b;
+}
+
+.tech-solutions-intro {
+  max-width: 365px;
+  margin: 0 0 8px;
+  color: rgba(243, 241, 235, 0.57);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+/* =========================================
+   SOLUTIONS GRID
+========================================= */
+
+.tech-solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.tech-solutions-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 335px;
+  padding: 27px 25px 24px;
+  border: 1px solid rgba(243, 241, 235, 0.11);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.025);
+  transition:
+    border-color 0.35s ease,
+    background 0.35s ease,
+    transform 0.35s ease;
+}
+
+.tech-solutions-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(200, 169, 107, 0.5);
+  background: rgba(200, 169, 107, 0.055);
+}
+
+.tech-solutions-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tech-solutions-number {
+  color: rgba(243, 241, 235, 0.36);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tech-solutions-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 15px;
+  color: #c8a96b;
+  transition:
+    color 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.tech-solutions-card:hover .tech-solutions-icon {
+  border-color: #c8a96b;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-solutions-card-content {
+  flex: 1;
+  margin-top: 48px;
+}
+
+.tech-solutions-card-content h3 {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.4;
+}
+
+.tech-solutions-card-content p {
+  margin: 13px 0 0;
+  color: rgba(243, 241, 235, 0.52);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.tech-solutions-card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin-top: 30px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(243, 241, 235, 0.12);
+  color: #c8a96b;
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-solutions-card-link:hover {
+  color: #f3f1eb;
+}
+
+.tech-solutions-card-link svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-solutions-card-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.tech-solutions-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 55px;
+  padding-top: 27px;
+  border-top: 1px solid rgba(243, 241, 235, 0.13);
+}
+
+.tech-solutions-bottom p {
+  margin: 0;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.tech-solutions-bottom p span {
+  color: #f3f1eb;
+  font-weight: 700;
+}
+
+.tech-solutions-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.tech-solutions-contact:hover {
+  color: #f3f1eb;
+}
+
+.tech-solutions-contact svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-solutions-contact:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+  .tech-solutions-preview {
+    padding: 105px 40px 90px;
+  }
+
+  .tech-solutions-header {
+    gap: 35px;
+  }
+
+  .tech-solutions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .tech-solutions-card {
+    min-height: 310px;
+  }
+
+  .tech-solutions-card-content {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-solutions-preview {
+    padding: 85px 28px 75px;
+  }
+
+  .tech-solutions-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 45px;
+  }
+
+  .tech-solutions-intro {
+    max-width: 550px;
+  }
+
+  .tech-solutions-heading {
+    font-size: clamp(42px, 7vw, 58px);
+    letter-spacing: -3px;
+  }
+
+  .tech-solutions-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-solutions-preview {
+    padding: 75px 21px 65px;
+  }
+
+  .tech-solutions-heading {
+    font-size: clamp(37px, 9vw, 48px);
+    letter-spacing: -2.5px;
+  }
+
+  .tech-solutions-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .tech-solutions-card {
+    min-height: 285px;
+    padding: 24px 22px 21px;
+  }
+
+  .tech-solutions-card-content {
+    margin-top: 30px;
+  }
+
+  .tech-solutions-card-content h3 {
+    font-size: 19px;
+  }
+
+  .tech-solutions-card-content p {
+    font-size: 11px;
+  }
+
+  .tech-solutions-bottom {
+    margin-top: 40px;
+    padding-top: 22px;
+  }
+}

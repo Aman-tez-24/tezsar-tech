@@ -1,0 +1,257 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — FOOTER
+========================================= */
+
+.tech-footer {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 28px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-footer::before {
+  content: "";
+  position: absolute;
+  top: -240px;
+  right: -160px;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,169,107,.09), transparent 70%);
+  pointer-events: none;
+}
+
+.tech-footer__top,
+.tech-footer__bottom {
+  position: relative;
+  z-index: 1;
+}
+
+.tech-footer__top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 64px;
+  padding-bottom: 82px;
+}
+
+.tech-footer__brand {
+  max-width: 340px;
+}
+
+.tech-footer__wordmark {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.tech-footer__logo {
+  display: block;
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  margin-left:-8px;
+  filter: brightness(0) invert(1);
+}
+
+.tech-footer__division {
+  display: block;
+  margin-bottom: 22px;
+  color: #c8a96b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.tech-footer__brand p {
+  max-width: 310px;
+  margin: 0;
+  color: rgba(243,241,235,.58);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.tech-footer__project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #c8a96b;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color .3s ease;
+}
+
+.tech-footer__project-link:hover {
+  color: #f3f1eb;
+}
+
+.tech-footer__project-link svg {
+  transition: transform .3s ease;
+}
+
+.tech-footer__project-link:hover svg {
+  transform: translate(3px,-3px);
+}
+
+.tech-footer__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.tech-footer__group h3 {
+  margin: 0 0 8px;
+  color: #f3f1eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.tech-footer__group a {
+  color: rgba(243,241,235,.55);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color .3s ease, transform .3s ease;
+}
+
+.tech-footer__group a:hover {
+  color: #c8a96b;
+  transform: translateX(4px);
+}
+
+/* BOTTOM */
+
+.tech-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(243,241,235,.12);
+}
+
+.tech-footer__bottom p {
+  margin: 0;
+  color: rgba(243,241,235,.4);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.tech-footer__legal {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tech-footer__legal a {
+  color: rgba(243,241,235,.45);
+  font-size: 11px;
+  text-decoration: none;
+  transition: color .3s ease;
+}
+
+.tech-footer__legal a:hover {
+  color: #c8a96b;
+}
+
+.tech-footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tech-footer__socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(243,241,235,.15);
+  border-radius: 50%;
+  color: rgba(243,241,235,.7);
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+
+.tech-footer__socials a:hover {
+  border-color: #c8a96b;
+  background: #c8a96b;
+  color: #171714;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .tech-footer__top {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 48px 36px;
+  }
+
+  .tech-footer__brand {
+    grid-column: 1 / -1;
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 700px) {
+  .tech-footer {
+    padding: 68px 0 24px;
+  }
+
+  .tech-footer__top {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 48px 28px;
+    padding-bottom: 56px;
+  }
+
+  .tech-footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .tech-footer__logo {
+    width: 138px;
+  }
+
+  .tech-footer__brand p {
+    font-size: 13px;
+  }
+
+  .tech-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tech-footer__legal {
+    flex-wrap: wrap;
+    gap: 16px 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .tech-footer__top {
+    gap: 40px 18px;
+  }
+
+  .tech-footer__group {
+    gap: 15px;
+  }
+
+  .tech-footer__group h3 {
+    font-size: 10px;
+  }
+
+  .tech-footer__group a {
+    font-size: 12px;
+  }
+}

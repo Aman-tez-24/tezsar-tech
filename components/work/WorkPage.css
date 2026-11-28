@@ -1,0 +1,777 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — WORK PAGE
+========================================= */
+
+.tech-work-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-work-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.tech-work-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 680px;
+  padding: 100px 64px 35px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-work-hero-glow {
+  position: absolute;
+  top: -170px;
+  right: -100px;
+  width: 750px;
+  height: 750px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.13),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.tech-work-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 520px;
+}
+
+.tech-work-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 750px;
+}
+
+.tech-work-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(243, 241, 235, 0.6);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-work-eyebrow > span {
+  width: 30px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-work-hero-content h1 {
+  margin: 30px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.tech-work-hero-content h1 span {
+  color: #c8a96b;
+}
+
+.tech-work-hero-content > p {
+  max-width: 480px;
+  margin: 26px 0 0;
+  color: rgba(243, 241, 235, 0.62);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.tech-work-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 35px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-work-hero-link:hover {
+  gap: 20px;
+}
+
+/* Hero visual */
+
+.tech-work-hero-visual {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(43vw, 490px);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+}
+
+.tech-work-visual-ring {
+  position: absolute;
+  border: 1px solid rgba(200, 169, 107, 0.22);
+  border-radius: 50%;
+}
+
+.tech-work-ring-one {
+  width: 100%;
+  height: 100%;
+}
+
+.tech-work-ring-two {
+  width: 72%;
+  height: 72%;
+  border-color: rgba(200, 169, 107, 0.32);
+}
+
+.tech-work-ring-three {
+  width: 45%;
+  height: 45%;
+  border-color: rgba(200, 169, 107, 0.45);
+}
+
+.tech-work-visual-core {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 125px;
+  height: 125px;
+  border: 1px solid rgba(200, 169, 107, 0.5);
+  border-radius: 38px;
+  background: rgba(200, 169, 107, 0.08);
+  color: #c8a96b;
+  box-shadow: 0 0 80px rgba(200, 169, 107, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.tech-work-visual-label {
+  position: absolute;
+  right: 2%;
+  bottom: 20%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 16px;
+  border: 1px solid rgba(200, 169, 107, 0.25);
+  border-radius: 30px;
+  background: rgba(23, 23, 20, 0.85);
+  color: rgba(243, 241, 235, 0.75);
+  font-size: 9px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+}
+
+.tech-work-visual-label svg {
+  color: #c8a96b;
+}
+
+.tech-work-hero-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 23px;
+  border-top: 1px solid rgba(243, 241, 235, 0.15);
+}
+
+.tech-work-hero-bottom span {
+  color: rgba(243, 241, 235, 0.4);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.tech-work-intro {
+  padding: 110px 64px;
+  background: #f3f1eb;
+}
+
+.tech-work-intro-grid {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 70px;
+}
+
+.tech-work-dark-eyebrow {
+  color: rgba(23, 23, 20, 0.55);
+}
+
+.tech-work-dark-eyebrow > span {
+  background: #a98a5d;
+}
+
+.tech-work-intro-grid h2 {
+  margin: 0;
+  color: #171714;
+  font-size: clamp(38px, 4.5vw, 59px);
+  font-weight: 800;
+  letter-spacing: -3px;
+  line-height: 1.15;
+}
+
+.tech-work-intro-grid h2 span {
+  color: #a98a5d;
+}
+
+.tech-work-intro-grid > div:last-child > p {
+  max-width: 650px;
+  margin: 27px 0 0;
+  color: rgba(23, 23, 20, 0.65);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =========================================
+   PROJECTS
+========================================= */
+
+.tech-work-projects {
+  padding: 115px 64px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-work-projects-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.tech-work-projects-heading h2 {
+  margin: 28px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(43px, 5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-work-projects-heading h2 span {
+  color: #c8a96b;
+}
+
+.tech-work-projects-heading > p {
+  max-width: 350px;
+  margin: 0 0 5px;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.tech-work-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 55px 24px;
+}
+
+.tech-work-project-card {
+  min-width: 0;
+}
+
+.tech-work-project-image-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #24231e;
+  text-decoration: none;
+}
+
+.tech-work-project-image {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1.55;
+  background: #24231e;
+}
+
+.tech-work-project-image img {
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.tech-work-project-card:hover .tech-work-project-image img {
+  transform: scale(1.045);
+}
+
+.tech-work-project-image-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 22px;
+  background: linear-gradient(
+    180deg,
+    transparent 50%,
+    rgba(23, 23, 20, 0.65)
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.tech-work-project-card:hover .tech-work-project-image-overlay {
+  opacity: 1;
+}
+
+.tech-work-project-image-overlay span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border-radius: 30px;
+  background: #c8a96b;
+  color: #171714;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-work-project-info {
+  padding: 23px 3px 0;
+}
+
+.tech-work-project-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.tech-work-project-meta span:first-child {
+  color: #c8a96b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.tech-work-project-meta span:last-child {
+  color: rgba(243, 241, 235, 0.35);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-work-project-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.tech-work-project-title-row h3 {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.tech-work-project-title-row > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(200, 169, 107, 0.35);
+  border-radius: 50%;
+  color: #c8a96b;
+  transition: all 0.3s ease;
+}
+
+.tech-work-project-title-row > a:hover {
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-work-project-info > p {
+  max-width: 490px;
+  margin: 13px 0 0;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.tech-work-project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.tech-work-project-tags span {
+  padding: 8px 12px;
+  border: 1px solid rgba(243, 241, 235, 0.13);
+  border-radius: 30px;
+  color: rgba(243, 241, 235, 0.6);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* =========================================
+   PHILOSOPHY
+========================================= */
+
+.tech-work-philosophy {
+  padding: 115px 64px;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-work-philosophy-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.tech-work-philosophy-content h2 {
+  margin: 28px 0 0;
+  color: #171714;
+  font-size: clamp(43px, 5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-work-philosophy-content h2 span {
+  color: rgba(23, 23, 20, 0.55);
+}
+
+.tech-work-philosophy-content > p {
+  max-width: 450px;
+  margin: 25px 0 0;
+  color: rgba(23, 23, 20, 0.7);
+  font-size: 12px;
+  line-height: 1.95;
+}
+
+.tech-work-philosophy-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+  color: #171714;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-work-philosophy-link:hover {
+  gap: 20px;
+}
+
+/* Philosophy visual */
+
+.tech-work-philosophy-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+.tech-work-philosophy-shape {
+  position: absolute;
+  border: 1px solid rgba(23, 23, 20, 0.25);
+  border-radius: 50%;
+}
+
+.tech-work-shape-one {
+  width: 100%;
+  height: 100%;
+}
+
+.tech-work-shape-two {
+  width: 75%;
+  height: 75%;
+}
+
+.tech-work-shape-three {
+  width: 50%;
+  height: 50%;
+}
+
+.tech-work-philosophy-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 13px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(23, 23, 20, 0.35);
+  border-radius: 38px;
+  background: rgba(243, 241, 235, 0.3);
+}
+
+.tech-work-philosophy-center span {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.tech-work-philosophy-center svg {
+  color: rgba(23, 23, 20, 0.6);
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.tech-work-cta {
+  padding: 110px 64px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-work-cta h2 {
+  margin: 28px 0 0;
+  color: #171714;
+  font-size: clamp(46px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.tech-work-cta h2 span {
+  color: #a98a5d;
+}
+
+.tech-work-cta > div > p {
+  max-width: 470px;
+  margin: 25px 0 0;
+  color: rgba(23, 23, 20, 0.62);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.tech-work-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 54px;
+  margin-top: 32px;
+  padding: 0 24px;
+  border: 1px solid #171714;
+  border-radius: 40px;
+  background: #171714;
+  color: #f3f1eb;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.tech-work-cta-button:hover {
+  background: transparent;
+  color: #171714;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-work-hero,
+  .tech-work-intro,
+  .tech-work-projects,
+  .tech-work-philosophy,
+  .tech-work-cta {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .tech-work-hero-visual {
+    right: -8%;
+    width: 44vw;
+    opacity: 0.7;
+  }
+
+  .tech-work-intro-grid,
+  .tech-work-philosophy-grid {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-work-hero {
+    min-height: 640px;
+    padding-top: 85px;
+  }
+
+  .tech-work-hero-inner {
+    min-height: 490px;
+  }
+
+  .tech-work-hero-visual {
+    right: -15%;
+    width: 400px;
+    opacity: 0.2;
+  }
+
+  .tech-work-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .tech-work-projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tech-work-philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .tech-work-philosophy-visual {
+    max-width: 390px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-work-hero,
+  .tech-work-intro,
+  .tech-work-projects,
+  .tech-work-philosophy,
+  .tech-work-cta {
+    padding-right: 21px;
+    padding-left: 21px;
+  }
+
+  .tech-work-hero {
+    min-height: 620px;
+    padding-top: 75px;
+  }
+
+  .tech-work-hero-inner {
+    min-height: 490px;
+  }
+
+  .tech-work-hero-content h1 {
+    font-size: clamp(39px, 10vw, 53px);
+    letter-spacing: -2.8px;
+  }
+
+  .tech-work-hero-content > p {
+    font-size: 12px;
+  }
+
+  .tech-work-hero-visual {
+    right: -42%;
+    width: 340px;
+    opacity: 0.16;
+  }
+
+  .tech-work-visual-core {
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+  }
+
+  .tech-work-hero-bottom span {
+    font-size: 7px;
+  }
+
+  .tech-work-intro,
+  .tech-work-projects,
+  .tech-work-philosophy,
+  .tech-work-cta {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .tech-work-intro-grid h2,
+  .tech-work-projects-heading h2,
+  .tech-work-philosophy-content h2 {
+    font-size: 40px;
+    letter-spacing: -2.5px;
+  }
+
+  .tech-work-project-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .tech-work-project-image {
+    aspect-ratio: 1.35;
+  }
+
+  .tech-work-project-title-row h3 {
+    font-size: 19px;
+  }
+
+  .tech-work-project-image-overlay {
+    opacity: 1;
+  }
+
+  .tech-work-philosophy-visual {
+    max-width: 310px;
+  }
+
+  .tech-work-philosophy-center {
+    width: 115px;
+    height: 115px;
+    border-radius: 30px;
+  }
+
+  .tech-work-philosophy-center span {
+    font-size: 14px;
+  }
+
+  .tech-work-cta h2 {
+    font-size: 44px;
+    letter-spacing: -2.8px;
+  }
+
+  .tech-work-cta > div > p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-work-page *,
+  .tech-work-page *::before,
+  .tech-work-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

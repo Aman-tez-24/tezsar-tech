@@ -1,17 +1,12 @@
+import type { Metadata } from "next";
+import GetStartedPage from "@/components/get-started/GetStartedPage";
+
+export const metadata: Metadata = {
+  title: "Start a Project",
+  description:
+    "Start your next digital project with TezSar Technology. Share your requirements and explore how we can turn your ideas into meaningful digital solutions.",
+};
+
 export default function Page() {
-  return (
-    <main style={{
-      minHeight: "100vh",
-      padding: "140px 6%",
-      background: "#f3f1eb",
-      color: "#171714"
-    }}>
-      <h1 style={{ fontSize: "48px", fontWeight: 800 }}>
-        get-started
-      </h1>
-      <p style={{ marginTop: "20px", color: "#77746c" }}>
-        This page is under development.
-      </p>
-    </main>
-  );
+  return <GetStartedPage />;
 }

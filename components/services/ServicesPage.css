@@ -1,0 +1,809 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — SERVICES PAGE
+========================================= */
+
+.tech-services-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f3f1eb;
+}
+
+.tech-services-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.tech-services-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 720px;
+  padding: 100px 64px 35px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-services-hero-glow {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.1),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.tech-services-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 550px;
+}
+
+.tech-services-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 700px;
+}
+
+.tech-services-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(243, 241, 235, 0.6);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-services-eyebrow > span {
+  width: 30px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-services-hero-content h1 {
+  margin: 30px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(53px, 6.2vw, 82px);
+  font-weight: 800;
+  letter-spacing: -4.5px;
+  line-height: 1.06;
+}
+
+.tech-services-hero-content h1 span {
+  color: #c8a96b;
+}
+
+.tech-services-hero-content > p {
+  max-width: 490px;
+  margin: 27px 0 0;
+  color: rgba(243, 241, 235, 0.65);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.tech-services-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.tech-services-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 52px;
+  padding: 0 22px;
+  border: 1px solid #c8a96b;
+  border-radius: 40px;
+  background: #c8a96b;
+  color: #171714;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.tech-services-primary-button:hover {
+  background: transparent;
+  color: #c8a96b;
+}
+
+.tech-services-text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f3f1eb;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-services-text-button:hover {
+  color: #c8a96b;
+}
+
+/* Hero visual */
+
+.tech-services-hero-visual {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(43vw, 510px);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+}
+
+.tech-services-orbit {
+  position: absolute;
+  border: 1px solid rgba(200, 169, 107, 0.2);
+  border-radius: 50%;
+}
+
+.tech-services-orbit-one {
+  width: 100%;
+  height: 100%;
+}
+
+.tech-services-orbit-two {
+  width: 75%;
+  height: 75%;
+  border-color: rgba(200, 169, 107, 0.3);
+}
+
+.tech-services-orbit-three {
+  width: 49%;
+  height: 49%;
+  border-color: rgba(200, 169, 107, 0.4);
+}
+
+.tech-services-orbit-center {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(200, 169, 107, 0.55);
+  border-radius: 50%;
+  background: rgba(200, 169, 107, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.tech-services-orbit-center span {
+  color: #c8a96b;
+  font-size: 78px;
+  font-weight: 800;
+  letter-spacing: -9px;
+  line-height: 1;
+}
+
+.tech-services-orbit-center small {
+  margin-top: 10px;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.tech-services-orbit-item {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 16px;
+  background: #22221e;
+  color: #c8a96b;
+}
+
+.tech-services-orbit-item-one {
+  top: 9%;
+  left: 46%;
+}
+
+.tech-services-orbit-item-two {
+  top: 45%;
+  right: 4%;
+}
+
+.tech-services-orbit-item-three {
+  bottom: 8%;
+  left: 45%;
+}
+
+.tech-services-orbit-item-four {
+  top: 45%;
+  left: 4%;
+}
+
+.tech-services-hero-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(243, 241, 235, 0.15);
+}
+
+.tech-services-hero-bottom span {
+  color: rgba(243, 241, 235, 0.4);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.tech-services-intro {
+  padding: 110px 64px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-services-eyebrow-dark {
+  color: rgba(23, 23, 20, 0.55);
+}
+
+.tech-services-intro-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.tech-services-intro-grid h2 {
+  margin: 0;
+  color: #171714;
+  font-size: clamp(43px, 5vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-services-intro-grid h2 span {
+  color: #a98a5d;
+}
+
+.tech-services-intro-copy {
+  max-width: 480px;
+  padding-top: 5px;
+}
+
+.tech-services-intro-copy p {
+  margin: 0 0 20px;
+  color: rgba(23, 23, 20, 0.65);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =========================================
+   SERVICES GRID
+========================================= */
+
+.tech-services-list {
+  padding: 115px 64px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-services-list-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 65px;
+}
+
+.tech-services-list-heading h2 {
+  margin: 27px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(43px, 5vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-services-list-heading h2 span {
+  color: #c8a96b;
+}
+
+.tech-services-list-heading > p {
+  max-width: 350px;
+  margin: 0 0 7px;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.tech-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tech-services-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 335px;
+  padding: 30px;
+  border: 1px solid rgba(243, 241, 235, 0.12);
+  border-radius: 22px;
+  background: #20201c;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+.tech-services-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(200, 169, 107, 0.5);
+  background: #25241f;
+}
+
+.tech-services-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.tech-services-card-top > span {
+  color: rgba(243, 241, 235, 0.35);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-services-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 15px;
+  color: #c8a96b;
+}
+
+.tech-services-card-category {
+  color: #c8a96b;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.tech-services-card h3 {
+  margin: 14px 0 0;
+  color: #f3f1eb;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.35;
+}
+
+.tech-services-card > p {
+  margin: 14px 0 25px;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.tech-services-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  color: #c8a96b;
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-services-card-link:hover {
+  gap: 18px;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.tech-services-benefits {
+  padding: 120px 64px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-services-benefits-inner {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.tech-services-benefits-content h2 {
+  margin: 30px 0 0;
+  color: #171714;
+  font-size: clamp(43px, 5vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-services-benefits-content h2 span {
+  color: #a98a5d;
+}
+
+.tech-services-benefits-content > p {
+  max-width: 440px;
+  margin: 25px 0 0;
+  color: rgba(23, 23, 20, 0.6);
+  font-size: 12px;
+  line-height: 1.95;
+}
+
+.tech-services-benefits-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  color: #171714;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-services-benefits-link:hover {
+  gap: 19px;
+}
+
+.tech-services-benefits-link svg {
+  color: #a98a5d;
+}
+
+.tech-services-benefits-list {
+  border-top: 1px solid rgba(23, 23, 20, 0.15);
+}
+
+.tech-services-benefit-item {
+  display: grid;
+  grid-template-columns: 35px 1fr 22px;
+  align-items: center;
+  gap: 15px;
+  min-height: 90px;
+  border-bottom: 1px solid rgba(23, 23, 20, 0.15);
+}
+
+.tech-services-benefit-number {
+  color: #a98a5d;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-services-benefit-item p {
+  margin: 0;
+  color: #171714;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.tech-services-benefit-item > svg {
+  color: #a98a5d;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.tech-services-cta {
+  padding: 110px 64px;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-services-cta-inner {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.tech-services-cta .tech-services-eyebrow {
+  color: rgba(23, 23, 20, 0.65);
+}
+
+.tech-services-cta .tech-services-eyebrow > span {
+  background: #171714;
+}
+
+.tech-services-cta h2 {
+  margin: 28px 0 0;
+  color: #171714;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.tech-services-cta h2 span {
+  color: rgba(23, 23, 20, 0.6);
+}
+
+.tech-services-cta p {
+  max-width: 470px;
+  margin: 24px 0 0;
+  color: rgba(23, 23, 20, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.tech-services-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 54px;
+  margin-top: 32px;
+  padding: 0 24px;
+  border: 1px solid #171714;
+  border-radius: 40px;
+  background: #171714;
+  color: #f3f1eb;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.tech-services-cta-button:hover {
+  background: transparent;
+  color: #171714;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-services-hero,
+  .tech-services-intro,
+  .tech-services-list,
+  .tech-services-benefits,
+  .tech-services-cta {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .tech-services-hero-visual {
+    right: -8%;
+    width: 44vw;
+    opacity: 0.75;
+  }
+
+  .tech-services-benefits-inner {
+    gap: 55px;
+  }
+
+  .tech-services-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-services-hero {
+    min-height: 680px;
+    padding-top: 90px;
+  }
+
+  .tech-services-hero-inner {
+    min-height: 550px;
+  }
+
+  .tech-services-hero-content {
+    max-width: 650px;
+  }
+
+  .tech-services-hero-content h1 {
+    font-size: clamp(48px, 8vw, 68px);
+  }
+
+  .tech-services-hero-visual {
+    right: -18%;
+    width: 420px;
+    opacity: 0.25;
+  }
+
+  .tech-services-intro,
+  .tech-services-list,
+  .tech-services-benefits {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+
+  .tech-services-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 45px;
+  }
+
+  .tech-services-list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 45px;
+  }
+
+  .tech-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tech-services-benefits-inner {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .tech-services-cta {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-services-hero,
+  .tech-services-intro,
+  .tech-services-list,
+  .tech-services-benefits,
+  .tech-services-cta {
+    padding-right: 21px;
+    padding-left: 21px;
+  }
+
+  .tech-services-hero {
+    min-height: 650px;
+    padding-top: 80px;
+  }
+
+  .tech-services-hero-inner {
+    min-height: 530px;
+  }
+
+  .tech-services-hero-content h1 {
+    font-size: clamp(40px, 10vw, 54px);
+    letter-spacing: -2.8px;
+  }
+
+  .tech-services-hero-content > p {
+    font-size: 12px;
+  }
+
+  .tech-services-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tech-services-hero-visual {
+    right: -42%;
+    width: 350px;
+    opacity: 0.17;
+  }
+
+  .tech-services-orbit-center {
+    width: 115px;
+    height: 115px;
+  }
+
+  .tech-services-orbit-center span {
+    font-size: 60px;
+  }
+
+  .tech-services-orbit-item {
+    width: 39px;
+    height: 39px;
+    border-radius: 13px;
+  }
+
+  .tech-services-orbit-item svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .tech-services-hero-bottom span {
+    font-size: 7px;
+  }
+
+  .tech-services-intro,
+  .tech-services-list,
+  .tech-services-benefits {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .tech-services-intro-grid h2,
+  .tech-services-list-heading h2,
+  .tech-services-benefits-content h2 {
+    font-size: 41px;
+    letter-spacing: -2.5px;
+  }
+
+  .tech-services-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .tech-services-card {
+    min-height: 300px;
+    padding: 25px;
+  }
+
+  .tech-services-benefits-inner {
+    gap: 40px;
+  }
+
+  .tech-services-benefit-item {
+    grid-template-columns: 27px 1fr 20px;
+    gap: 10px;
+    min-height: 80px;
+  }
+
+  .tech-services-benefit-item p {
+    font-size: 11px;
+  }
+
+  .tech-services-cta {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .tech-services-cta h2 {
+    font-size: 43px;
+    letter-spacing: -2.8px;
+  }
+
+  .tech-services-cta p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-services-page *,
+  .tech-services-page *::before,
+  .tech-services-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

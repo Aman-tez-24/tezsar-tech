@@ -1,0 +1,336 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — LEGAL PAGES
+========================================= */
+
+.tech-legal-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-legal-container {
+  width: min(100% - 128px, 1440px);
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.tech-legal-hero {
+  position: relative;
+  padding: 145px 0 100px;
+  overflow: hidden;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-legal-hero::before {
+  position: absolute;
+  top: -300px;
+  right: -180px;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.14),
+    transparent 70%
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.tech-legal-hero .tech-legal-container {
+  position: relative;
+  z-index: 1;
+}
+
+.tech-legal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.tech-legal-eyebrow::before {
+  width: 28px;
+  height: 1px;
+  background: #c8a96b;
+  content: "";
+}
+
+.tech-legal-hero h1 {
+  max-width: 1000px;
+  margin: 0;
+  font-size: clamp(54px, 8vw, 112px);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -6px;
+}
+
+.tech-legal-hero h1 span {
+  color: #c8a96b;
+}
+
+.tech-legal-hero p {
+  max-width: 580px;
+  margin: 30px 0 0;
+  color: rgba(243, 241, 235, 0.68);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.tech-legal-updated {
+  display: inline-block;
+  margin-top: 34px;
+  color: rgba(243, 241, 235, 0.45);
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* CONTENT LAYOUT */
+
+.tech-legal-content {
+  padding: 100px 0 130px;
+}
+
+.tech-legal-content > .tech-legal-container {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 760px);
+  justify-content: space-between;
+  align-items: start;
+  gap: 90px;
+}
+
+/* SIDEBAR */
+
+.tech-legal-sidebar {
+  position: sticky;
+  top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 25px 20px;
+  border: 1px solid rgba(23, 23, 20, 0.08);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.tech-legal-sidebar > span {
+  margin-bottom: 15px;
+  color: #a98a5d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.tech-legal-sidebar a {
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #68665f;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease;
+}
+
+.tech-legal-sidebar a:hover {
+  background: rgba(200, 169, 107, 0.13);
+  color: #171714;
+}
+
+/* ARTICLE */
+
+.tech-legal-article {
+  min-width: 0;
+}
+
+.tech-legal-intro {
+  margin: 0 0 65px;
+  color: #46443e;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.tech-legal-article section {
+  padding: 0 0 42px;
+  margin: 0 0 42px;
+  border-bottom: 1px solid rgba(23, 23, 20, 0.1);
+  scroll-margin-top: 40px;
+}
+
+.tech-legal-article section:last-of-type {
+  border-bottom: none;
+}
+
+.tech-legal-article h2 {
+  margin: 0 0 22px;
+  color: #171714;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+}
+
+.tech-legal-article p {
+  margin: 0 0 18px;
+  color: #69675f;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.tech-legal-article p:last-child {
+  margin-bottom: 0;
+}
+
+.tech-legal-article ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 0 0 22px;
+  margin: 20px 0;
+}
+
+.tech-legal-article li {
+  padding-left: 5px;
+  color: #69675f;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.tech-legal-article li::marker {
+  color: #b18e55;
+}
+
+/* CONTACT DETAILS */
+
+.tech-legal-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 25px 28px;
+  margin-top: 25px;
+  border: 1px solid rgba(200, 169, 107, 0.25);
+  border-radius: 18px;
+  background: rgba(200, 169, 107, 0.09);
+}
+
+.tech-legal-contact strong {
+  color: #171714;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.tech-legal-contact a {
+  color: #9a7948;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tech-legal-contact a:hover {
+  text-decoration: underline;
+}
+
+.tech-legal-contact span {
+  color: #77746b;
+  font-size: 12px;
+}
+
+/* DISCLAIMER */
+
+.tech-legal-disclaimer {
+  padding: 22px 25px;
+  border-radius: 16px;
+  background: #e9e5db;
+  color: #77746b;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .tech-legal-container {
+    width: min(100% - 80px, 1440px);
+  }
+
+  .tech-legal-content > .tech-legal-container {
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 45px;
+  }
+}
+
+@media (max-width: 760px) {
+  .tech-legal-container {
+    width: calc(100% - 40px);
+  }
+
+  .tech-legal-hero {
+    padding: 115px 0 75px;
+  }
+
+  .tech-legal-hero h1 {
+    font-size: clamp(48px, 12vw, 76px);
+    letter-spacing: -3px;
+  }
+
+  .tech-legal-hero p {
+    font-size: 14px;
+  }
+
+  .tech-legal-content {
+    padding: 65px 0 85px;
+  }
+
+  .tech-legal-content > .tech-legal-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .tech-legal-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    padding: 20px;
+  }
+
+  .tech-legal-sidebar > span {
+    grid-column: 1 / -1;
+  }
+
+  .tech-legal-intro {
+    margin-bottom: 45px;
+    font-size: 16px;
+  }
+
+  .tech-legal-article h2 {
+    font-size: 22px;
+  }
+
+  .tech-legal-article p,
+  .tech-legal-article li {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .tech-legal-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-legal-hero h1 {
+    font-size: 46px;
+  }
+}

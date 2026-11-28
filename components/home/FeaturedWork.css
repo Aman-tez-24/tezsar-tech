@@ -1,0 +1,384 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — FEATURED WORK
+========================================= */
+
+.tech-work-preview {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 125px 64px 105px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-work-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.tech-work-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 65px;
+}
+
+.tech-work-heading-area {
+  max-width: 750px;
+}
+
+.tech-work-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  color: #8d7954;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-work-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-work-heading {
+  margin: 0;
+  color: #171714;
+  font-size: clamp(48px, 5.3vw, 74px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.12;
+}
+
+.tech-work-heading span {
+  color: #a98a5d;
+}
+
+.tech-work-header-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 370px;
+  padding-bottom: 8px;
+}
+
+.tech-work-intro {
+  margin: 0;
+  color: rgba(23, 23, 20, 0.58);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.95;
+}
+
+.tech-work-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  color: #a98a5d;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-work-all-link:hover {
+  color: #171714;
+}
+
+.tech-work-all-link svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-work-all-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.tech-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.tech-work-card {
+  min-width: 0;
+}
+
+.tech-work-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.tech-work-image-wrap {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1.15 / 1;
+  border-radius: 19px;
+  background: #dedbd1;
+  isolation: isolate;
+}
+
+.tech-work-image {
+  z-index: -2;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tech-work-card:hover .tech-work-image {
+  transform: scale(1.06);
+}
+
+.tech-work-image-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(23, 23, 20, 0.18),
+    transparent 35%,
+    rgba(23, 23, 20, 0.15)
+  );
+  pointer-events: none;
+}
+
+.tech-work-project-number {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(243, 241, 235, 0.55);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+}
+
+.tech-work-image-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid rgba(243, 241, 235, 0.6);
+  border-radius: 50%;
+  background: rgba(23, 23, 20, 0.18);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tech-work-card:hover .tech-work-image-arrow {
+  transform: rotate(45deg);
+  border-color: #c8a96b;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-work-card-content {
+  padding: 24px 3px 0;
+}
+
+.tech-work-category {
+  color: #a98a5d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.tech-work-project-name {
+  margin: 11px 0 0;
+  color: #171714;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.35;
+  transition: color 0.3s ease;
+}
+
+.tech-work-card:hover .tech-work-project-name {
+  color: #a98a5d;
+}
+
+.tech-work-project-description {
+  max-width: 390px;
+  margin: 11px 0 0;
+  color: rgba(23, 23, 20, 0.56);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.tech-work-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 60px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(23, 23, 20, 0.15);
+}
+
+.tech-work-bottom > span {
+  color: rgba(23, 23, 20, 0.4);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.tech-work-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #a98a5d;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-work-cta:hover {
+  color: #171714;
+}
+
+.tech-work-cta svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-work-cta:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-work-preview {
+    padding: 105px 40px 90px;
+  }
+
+  .tech-work-header {
+    gap: 35px;
+  }
+
+  .tech-work-heading {
+    font-size: clamp(45px, 5.5vw, 65px);
+    letter-spacing: -3.5px;
+  }
+
+  .tech-work-grid {
+    gap: 16px;
+  }
+
+  .tech-work-project-name {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-work-preview {
+    padding: 85px 28px 75px;
+  }
+
+  .tech-work-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 28px;
+    margin-bottom: 45px;
+  }
+
+  .tech-work-header-side {
+    max-width: 560px;
+  }
+
+  .tech-work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 35px;
+  }
+
+  .tech-work-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .tech-work-card:last-child .tech-work-image-wrap {
+    aspect-ratio: 1.8 / 1;
+  }
+
+  .tech-work-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-work-preview {
+    padding: 75px 21px 65px;
+  }
+
+  .tech-work-heading {
+    font-size: clamp(40px, 10vw, 52px);
+    letter-spacing: -2.7px;
+  }
+
+  .tech-work-intro {
+    font-size: 12px;
+  }
+
+  .tech-work-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .tech-work-card:last-child {
+    grid-column: auto;
+  }
+
+  .tech-work-card:last-child .tech-work-image-wrap {
+    aspect-ratio: 1.15 / 1;
+  }
+
+  .tech-work-image-wrap {
+    aspect-ratio: 1.15 / 1;
+  }
+
+  .tech-work-project-name {
+    font-size: 20px;
+  }
+
+  .tech-work-bottom {
+    margin-top: 42px;
+    padding-top: 22px;
+  }
+
+  .tech-work-bottom > span {
+    font-size: 8px;
+    line-height: 1.7;
+  }
+}

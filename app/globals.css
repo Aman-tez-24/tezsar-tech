@@ -1,72 +1,100 @@
 
-@import "tailwindcss";
 @import "@fontsource-variable/manrope";
 
+@import "tailwindcss";
+
+/* =========================================
+   TEZSAR TECHNOLOGY — GLOBAL DESIGN SYSTEM
+========================================= */
+
 :root {
-  /* BRAND COLORS */
-  --ink: #171714;
-  --ink-soft: #292925;
-  --paper: #f3f1eb;
-  --paper-light: #faf9f6;
-  --gold: #c8a96b;
-  --gold-light: #ddc38e;
+  /* Brand colors */
+  --tech-black: #171714;
+  --tech-black-soft: #20201c;
+  --tech-black-light: #292923;
 
-  /* TEXT */
-  --text-primary: #171714;
-  --text-secondary: #77746c;
-  --text-light: #f3f1eb;
-  --text-muted: #aaa69c;
+  --tech-ivory: #f3f1eb;
+  --tech-white: #ffffff;
+  --tech-white-soft: #e9e6de;
 
-  /* BORDERS */
-  --border-light: rgba(23, 23, 20, 0.12);
-  --border-dark: rgba(243, 241, 235, 0.14);
+  --tech-gold: #c8a96b;
+  --tech-gold-dark: #a98a5d;
 
-  /* LAYOUT */
-  --container-width: 1440px;
-  --page-padding: 6%;
-  --section-spacing: 120px;
+  /* Text colors */
+  --tech-text-dark: #171714;
+  --tech-text-light: #f3f1eb;
+  --tech-text-muted: #89867e;
+  --tech-text-muted-light: #aaa79e;
 
-  /* RADIUS */
-  --radius-sm: 12px;
-  --radius-md: 20px;
-  --radius-lg: 30px;
-  --radius-xl: 40px;
+  /* Borders */
+  --tech-border-dark: rgba(23, 23, 20, 0.12);
+  --tech-border-light: rgba(243, 241, 235, 0.15);
 
-  /* TRANSITIONS */
-  --transition: 0.3s ease;
+  /* Typography */
+  --tech-font: "Manrope Variable", "Manrope", sans-serif;
+
+  /* Layout */
+  --tech-container: 1440px;
+  --tech-page-padding: 64px;
+
+  /* Rounded corners */
+  --tech-radius-sm: 12px;
+  --tech-radius-md: 18px;
+  --tech-radius-lg: 26px;
+  --tech-radius-xl: 36px;
+
+  /* Transitions */
+  --tech-transition: 0.3s ease;
 }
 
+/* =========================================
+   RESET
+========================================= */
+
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 110px;
 }
 
 body {
-  font-family: "Manrope Variable", sans-serif;
-  background: var(--paper);
-  color: var(--ink);
-  font-size: 16px;
-  line-height: 1.6;
+  min-height: 100vh;
   overflow-x: hidden;
+
+  background: var(--tech-ivory);
+  color: var(--tech-text-dark);
+
+  font-family: var(--tech-font);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--tech-font);
 }
 
 button,
 input,
 textarea,
 select {
-  font: inherit;
+  font-size: inherit;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+button {
+  cursor: pointer;
 }
 
 a {
@@ -74,22 +102,25 @@ a {
   text-decoration: none;
 }
 
-button {
-  cursor: pointer;
-}
-
 img,
+video,
 svg {
   display: block;
   max-width: 100%;
 }
 
-::selection {
-  background: var(--gold);
-  color: var(--ink);
+img {
+  height: auto;
 }
 
-/* TYPOGRAPHY */
+ul,
+ol {
+  list-style: none;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
 
 h1,
 h2,
@@ -97,6 +128,7 @@ h3,
 h4,
 h5,
 h6 {
+  font-family: var(--tech-font);
   font-weight: 800;
   line-height: 1.12;
   letter-spacing: -0.045em;
@@ -106,109 +138,306 @@ p {
   line-height: 1.8;
 }
 
-/* COMMON LAYOUT */
+::selection {
+  background: var(--tech-gold);
+  color: var(--tech-black);
+}
 
-.container {
-  width: min(
-    calc(100% - var(--page-padding) * 2),
-    var(--container-width)
-  );
+/* =========================================
+   GLOBAL CONTAINER
+========================================= */
+
+.tech-container {
+  width: 100%;
+  max-width: var(--tech-container);
   margin-inline: auto;
+  padding-inline: var(--tech-page-padding);
 }
 
-.section {
-  padding-block: var(--section-spacing);
+/* =========================================
+   SHARED EYEBROW
+========================================= */
+
+.tech-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--tech-gold-dark);
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
 
-.section-dark {
-  background: var(--ink);
-  color: var(--paper);
+.tech-eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: currentColor;
 }
 
-.section-light {
-  background: var(--paper);
-  color: var(--ink);
+/* =========================================
+   SHARED SECTION HEADING
+========================================= */
+
+.tech-section-heading {
+  max-width: 850px;
 }
 
-/* SCROLLBAR */
+.tech-section-heading h2 {
+  margin-top: 22px;
+
+  font-size: clamp(42px, 5.2vw, 76px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+.tech-section-heading h2 span {
+  color: var(--tech-gold);
+}
+
+.tech-section-heading p {
+  max-width: 580px;
+  margin-top: 24px;
+
+  color: var(--tech-text-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Light section heading */
+
+.tech-section-heading.light h2 {
+  color: var(--tech-ivory);
+}
+
+.tech-section-heading.light p {
+  color: var(--tech-text-muted-light);
+}
+
+/* =========================================
+   SHARED BUTTONS
+========================================= */
+
+.tech-button {
+  display: inline-flex;
+  min-height: 54px;
+
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  padding: 0 25px;
+
+  border: 1px solid transparent;
+  border-radius: 50px;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+
+  transition:
+    color var(--tech-transition),
+    background var(--tech-transition),
+    border-color var(--tech-transition),
+    transform var(--tech-transition);
+}
+
+.tech-button svg {
+  flex-shrink: 0;
+  transition: transform var(--tech-transition);
+}
+
+.tech-button:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* Primary */
+
+.tech-button-primary {
+  background: var(--tech-gold);
+  color: var(--tech-black);
+}
+
+.tech-button-primary:hover {
+  background: #d6b97f;
+  transform: translateY(-2px);
+}
+
+/* Secondary */
+
+.tech-button-secondary {
+  background: transparent;
+  color: var(--tech-black);
+  border-color: rgba(23, 23, 20, 0.25);
+}
+
+.tech-button-secondary:hover {
+  background: var(--tech-black);
+  color: var(--tech-ivory);
+  border-color: var(--tech-black);
+}
+
+/* Light */
+
+.tech-button-light {
+  background: var(--tech-ivory);
+  color: var(--tech-black);
+}
+
+.tech-button-light:hover {
+  background: var(--tech-gold);
+  transform: translateY(-2px);
+}
+
+/* Dark outline */
+
+.tech-button-dark {
+  background: transparent;
+  color: var(--tech-ivory);
+  border-color: rgba(243, 241, 235, 0.3);
+}
+
+.tech-button-dark:hover {
+  background: var(--tech-ivory);
+  color: var(--tech-black);
+  border-color: var(--tech-ivory);
+}
+
+/* =========================================
+   GLOBAL LINKS
+========================================= */
+
+.tech-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  transition: color var(--tech-transition);
+}
+
+.tech-text-link:hover {
+  color: var(--tech-gold-dark);
+}
+
+/* =========================================
+   DARK / LIGHT SECTION HELPERS
+========================================= */
+
+.tech-dark-section {
+  background: var(--tech-black);
+  color: var(--tech-ivory);
+}
+
+.tech-light-section {
+  background: var(--tech-ivory);
+  color: var(--tech-black);
+}
+
+/* =========================================
+   FORM ELEMENTS
+========================================= */
+
+input,
+textarea,
+select {
+  width: 100%;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--tech-gold);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--tech-gold-dark) var(--tech-ivory);
+}
 
 ::-webkit-scrollbar {
-  width: 0;
-  height: 0;
+  width: 7px;
 }
 
-html {
-  scrollbar-width: none;
+::-webkit-scrollbar-track {
+  background: var(--tech-ivory);
 }
 
-/* BUTTONS */
-
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 15px 28px;
-  border: 1px solid var(--gold);
-  border-radius: 50px;
-  background: var(--gold);
-  color: var(--ink);
-  font-weight: 800;
-  transition: var(--transition);
+::-webkit-scrollbar-thumb {
+  background: var(--tech-gold-dark);
+  border-radius: 20px;
 }
 
-.btn-primary:hover {
-  background: var(--gold-light);
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 15px 28px;
-  border: 1px solid currentColor;
-  border-radius: 50px;
-  background: transparent;
-  color: inherit;
-  font-weight: 700;
-  transition: var(--transition);
-}
-
-.btn-outline:hover {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--ink);
-}
-
-/* RESPONSIVE */
+/* =========================================
+   RESPONSIVE FOUNDATION
+========================================= */
 
 @media (max-width: 1024px) {
   :root {
-    --section-spacing: 90px;
-    --page-padding: 5%;
+    --tech-page-padding: 40px;
   }
 }
 
 @media (max-width: 768px) {
   :root {
-    --section-spacing: 70px;
-    --page-padding: 6%;
+    --tech-page-padding: 25px;
   }
 
-  body {
-    font-size: 15px;
+  .tech-section-heading h2 {
+    font-size: clamp(38px, 8vw, 58px);
   }
 
-  h1 {
-    letter-spacing: -0.035em;
+  .tech-section-heading p {
+    font-size: 14px;
+  }
+
+  .tech-button {
+    min-height: 50px;
+    padding-inline: 22px;
   }
 }
 
 @media (max-width: 480px) {
   :root {
-    --section-spacing: 55px;
-    --page-padding: 5%;
+    --tech-page-padding: 20px;
+  }
+
+  .tech-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

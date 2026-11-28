@@ -1,0 +1,407 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — SERVICES PREVIEW
+========================================= */
+
+.tech-services-preview {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 125px 64px 110px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-services-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.tech-services-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 70px;
+}
+
+.tech-services-heading-group {
+  max-width: 760px;
+}
+
+.tech-services-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  color: #c8a96b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-services-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-services-heading {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: clamp(48px, 5.3vw, 74px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.12;
+}
+
+.tech-services-heading span {
+  color: #c8a96b;
+}
+
+.tech-services-header-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 370px;
+  padding-bottom: 8px;
+}
+
+.tech-services-intro {
+  margin: 0;
+  color: rgba(243, 241, 235, 0.58);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.95;
+}
+
+.tech-services-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-services-all-link:hover {
+  color: #f3f1eb;
+}
+
+.tech-services-all-link svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-services-all-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   SERVICE CARDS
+========================================= */
+
+.tech-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tech-service-card {
+  position: relative;
+  min-width: 0;
+  min-height: 325px;
+  border: 1px solid rgba(243, 241, 235, 0.1);
+  border-radius: 20px;
+  background: #1e1e1a;
+  transition:
+    border-color 0.35s ease,
+    background 0.35s ease,
+    transform 0.35s ease;
+}
+
+.tech-service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(200, 169, 107, 0.5);
+  background: #24231e;
+}
+
+.tech-service-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 325px;
+  padding: 30px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.tech-service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.tech-service-number {
+  color: rgba(243, 241, 235, 0.32);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tech-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 15px;
+  background: rgba(200, 169, 107, 0.07);
+  color: #c8a96b;
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.tech-service-card:hover .tech-service-icon {
+  transform: rotate(-5deg);
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-service-category {
+  margin-bottom: 13px;
+  color: #c8a96b;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.tech-service-title {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.35;
+}
+
+.tech-service-description {
+  max-width: 340px;
+  margin: 13px 0 25px;
+  color: rgba(243, 241, 235, 0.52);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.tech-service-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(243, 241, 235, 0.1);
+  color: rgba(243, 241, 235, 0.45);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  transition: color 0.3s ease;
+}
+
+.tech-service-card:hover .tech-service-card-bottom {
+  color: #c8a96b;
+}
+
+.tech-service-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(243, 241, 235, 0.17);
+  border-radius: 50%;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tech-service-card:hover .tech-service-arrow {
+  transform: translate(2px, -2px);
+  border-color: #c8a96b;
+  background: #c8a96b;
+  color: #171714;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.tech-services-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 48px;
+  padding: 26px 0 0;
+  border-top: 1px solid rgba(243, 241, 235, 0.12);
+}
+
+.tech-services-footer p {
+  margin: 0;
+  color: rgba(243, 241, 235, 0.5);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.tech-services-footer p span {
+  color: #f3f1eb;
+  font-weight: 700;
+}
+
+.tech-services-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-services-contact-link:hover {
+  color: #f3f1eb;
+}
+
+.tech-services-contact-link svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-services-contact-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-services-preview {
+    padding: 105px 40px 90px;
+  }
+
+  .tech-services-header {
+    gap: 35px;
+  }
+
+  .tech-services-heading {
+    font-size: clamp(45px, 5.5vw, 65px);
+    letter-spacing: -3.5px;
+  }
+
+  .tech-service-card-link {
+    padding: 25px;
+  }
+
+  .tech-service-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-services-preview {
+    padding: 85px 28px 75px;
+  }
+
+  .tech-services-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .tech-services-header-side {
+    max-width: 560px;
+  }
+
+  .tech-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tech-service-card,
+  .tech-service-card-link {
+    min-height: 310px;
+  }
+
+  .tech-services-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-services-preview {
+    padding: 75px 21px 65px;
+  }
+
+  .tech-services-eyebrow {
+    margin-bottom: 24px;
+  }
+
+  .tech-services-heading {
+    font-size: clamp(40px, 10vw, 52px);
+    letter-spacing: -2.7px;
+  }
+
+  .tech-services-intro {
+    font-size: 12px;
+  }
+
+  .tech-services-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .tech-service-card,
+  .tech-service-card-link {
+    min-height: 285px;
+  }
+
+  .tech-service-card-link {
+    padding: 25px;
+  }
+
+  .tech-service-card-top {
+    margin-bottom: 30px;
+  }
+
+  .tech-service-title {
+    font-size: 20px;
+  }
+
+  .tech-service-description {
+    font-size: 12px;
+  }
+
+  .tech-services-footer {
+    margin-top: 35px;
+    padding-top: 22px;
+  }
+
+  .tech-services-footer p {
+    font-size: 11px;
+  }
+}

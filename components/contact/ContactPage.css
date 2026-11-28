@@ -1,0 +1,844 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — CONTACT PAGE
+========================================= */
+
+.tech-contact-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-contact-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.tech-contact-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 680px;
+  padding: 100px 64px 35px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-contact-hero-glow {
+  position: absolute;
+  top: -170px;
+  right: -100px;
+  width: 750px;
+  height: 750px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.13),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.tech-contact-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 520px;
+}
+
+.tech-contact-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+}
+
+.tech-contact-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(243, 241, 235, 0.6);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-contact-eyebrow > span {
+  width: 30px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-contact-hero-content h1 {
+  margin: 30px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.tech-contact-hero-content h1 span {
+  color: #c8a96b;
+}
+
+.tech-contact-hero-content > p {
+  max-width: 490px;
+  margin: 26px 0 0;
+  color: rgba(243, 241, 235, 0.62);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.tech-contact-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 35px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-contact-hero-link:hover {
+  gap: 20px;
+}
+
+/* Hero visual */
+
+.tech-contact-hero-visual {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(43vw, 490px);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+}
+
+.tech-contact-visual-ring {
+  position: absolute;
+  border: 1px solid rgba(200, 169, 107, 0.25);
+  border-radius: 50%;
+}
+
+.tech-contact-ring-one {
+  width: 100%;
+  height: 100%;
+}
+
+.tech-contact-ring-two {
+  width: 73%;
+  height: 73%;
+  border-color: rgba(200, 169, 107, 0.35);
+}
+
+.tech-contact-ring-three {
+  width: 46%;
+  height: 46%;
+  border-color: rgba(200, 169, 107, 0.45);
+}
+
+.tech-contact-visual-core {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(200, 169, 107, 0.5);
+  border-radius: 38px;
+  background: rgba(200, 169, 107, 0.08);
+  color: #c8a96b;
+  box-shadow: 0 0 80px rgba(200, 169, 107, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.tech-contact-visual-label {
+  position: absolute;
+  right: 0;
+  bottom: 19%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 30px;
+  background: rgba(23, 23, 20, 0.85);
+  color: rgba(243, 241, 235, 0.75);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  backdrop-filter: blur(10px);
+}
+
+.tech-contact-visual-label > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c8a96b;
+}
+
+.tech-contact-hero-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 23px;
+  border-top: 1px solid rgba(243, 241, 235, 0.15);
+}
+
+.tech-contact-hero-bottom span {
+  color: rgba(243, 241, 235, 0.4);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   CONTACT INFORMATION
+========================================= */
+
+.tech-contact-information {
+  padding: 110px 64px;
+  background: #f3f1eb;
+}
+
+.tech-contact-info-heading {
+  max-width: 680px;
+}
+
+.tech-contact-dark-eyebrow {
+  color: rgba(23, 23, 20, 0.55);
+}
+
+.tech-contact-dark-eyebrow > span {
+  background: #a98a5d;
+}
+
+.tech-contact-info-heading h2 {
+  margin: 28px 0 0;
+  color: #171714;
+  font-size: clamp(42px, 5vw, 63px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-contact-info-heading h2 span {
+  color: #a98a5d;
+}
+
+.tech-contact-info-heading > p {
+  max-width: 500px;
+  margin: 22px 0 0;
+  color: rgba(23, 23, 20, 0.62);
+  font-size: 12px;
+  line-height: 1.95;
+}
+
+.tech-contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 55px;
+}
+
+.tech-contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  min-height: 195px;
+  padding: 28px;
+  border: 1px solid rgba(23, 23, 20, 0.1);
+  border-radius: 22px;
+  background: #eeece5;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.tech-contact-info-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(169, 138, 93, 0.5);
+}
+
+.tech-contact-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(169, 138, 93, 0.35);
+  border-radius: 16px;
+  background: rgba(200, 169, 107, 0.12);
+  color: #a98a5d;
+}
+
+.tech-contact-info-card > span {
+  margin-top: 22px;
+  color: rgba(23, 23, 20, 0.5);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.tech-contact-info-card > a,
+.tech-contact-info-card > strong {
+  margin-top: 9px;
+  color: #171714;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.tech-contact-info-card > a:hover {
+  color: #a98a5d;
+}
+
+/* =========================================
+   CONTACT FORM SECTION
+========================================= */
+
+.tech-contact-form-section {
+  padding: 115px 64px;
+  background: #171714;
+  color: #f3f1eb;
+}
+
+.tech-contact-form-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 80px;
+}
+
+.tech-contact-form-intro {
+  position: sticky;
+  top: 40px;
+}
+
+.tech-contact-form-intro h2 {
+  margin: 28px 0 0;
+  color: #f3f1eb;
+  font-size: clamp(43px, 5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.12;
+}
+
+.tech-contact-form-intro h2 span {
+  color: #c8a96b;
+}
+
+.tech-contact-form-intro > p {
+  max-width: 430px;
+  margin: 25px 0 0;
+  color: rgba(243, 241, 235, 0.58);
+  font-size: 12px;
+  line-height: 1.95;
+}
+
+.tech-contact-form-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 440px;
+  margin-top: 40px;
+  padding: 22px;
+  border: 1px solid rgba(200, 169, 107, 0.2);
+  border-radius: 20px;
+  background: rgba(200, 169, 107, 0.06);
+}
+
+.tech-contact-form-note-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: rgba(200, 169, 107, 0.12);
+  color: #c8a96b;
+}
+
+.tech-contact-form-note > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tech-contact-form-note strong {
+  color: #f3f1eb;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.tech-contact-form-note span {
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.tech-contact-services-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  color: #c8a96b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.tech-contact-services-link:hover {
+  gap: 18px;
+}
+
+/* Form card */
+
+.tech-contact-form-card {
+  padding: 42px;
+  border: 1px solid rgba(243, 241, 235, 0.12);
+  border-radius: 25px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-contact-form-heading > span {
+  color: #a98a5d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.tech-contact-form-heading h3 {
+  margin: 13px 0 0;
+  color: #171714;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.tech-contact-form-heading > p {
+  margin: 10px 0 0;
+  color: rgba(23, 23, 20, 0.58);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.tech-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  margin-top: 32px;
+}
+
+.tech-contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tech-contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.tech-contact-field label {
+  color: #171714;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-contact-field input,
+.tech-contact-field select,
+.tech-contact-field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid rgba(23, 23, 20, 0.13);
+  border-radius: 13px;
+  outline: none;
+  background: #eeece5;
+  color: #171714;
+  font-family: inherit;
+  font-size: 11px;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.tech-contact-field input,
+.tech-contact-field select {
+  min-height: 49px;
+  padding: 0 15px;
+}
+
+.tech-contact-field textarea {
+  min-height: 125px;
+  padding: 15px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.tech-contact-field input::placeholder,
+.tech-contact-field textarea::placeholder {
+  color: rgba(23, 23, 20, 0.4);
+}
+
+.tech-contact-field select {
+  cursor: pointer;
+}
+
+.tech-contact-field input:focus,
+.tech-contact-field select:focus,
+.tech-contact-field textarea:focus {
+  border-color: #a98a5d;
+  background: #fffefa;
+}
+
+.tech-contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  min-height: 53px;
+  border: 1px solid #171714;
+  border-radius: 40px;
+  background: #171714;
+  color: #f3f1eb;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tech-contact-submit:hover:not(:disabled) {
+  background: transparent;
+  color: #171714;
+}
+
+.tech-contact-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tech-contact-form-disclaimer {
+  margin: -5px 0 0;
+  color: rgba(23, 23, 20, 0.5);
+  font-size: 9px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.tech-contact-form-disclaimer a {
+  color: #a98a5d;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.tech-contact-form-disclaimer a:hover {
+  text-decoration: underline;
+}
+
+.tech-contact-error {
+  margin: 0;
+  padding: 12px 15px;
+  border: 1px solid rgba(180, 65, 65, 0.25);
+  border-radius: 12px;
+  background: rgba(180, 65, 65, 0.07);
+  color: #9b3434;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Success state */
+
+.tech-contact-success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 440px;
+  text-align: center;
+}
+
+.tech-contact-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  border: 1px solid rgba(169, 138, 93, 0.4);
+  border-radius: 25px;
+  background: rgba(200, 169, 107, 0.13);
+  color: #a98a5d;
+}
+
+.tech-contact-success h3 {
+  margin: 25px 0 0;
+  color: #171714;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.tech-contact-success p {
+  max-width: 340px;
+  margin: 13px 0 0;
+  color: rgba(23, 23, 20, 0.6);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.tech-contact-success button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 13px 20px;
+  border: 1px solid #171714;
+  border-radius: 30px;
+  background: #171714;
+  color: #f3f1eb;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* =========================================
+   CLOSING CTA
+========================================= */
+
+.tech-contact-closing {
+  padding: 110px 64px;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-contact-closing h2 {
+  margin: 28px 0 0;
+  color: #171714;
+  font-size: clamp(46px, 5.8vw, 74px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.tech-contact-closing h2 span {
+  color: rgba(23, 23, 20, 0.55);
+}
+
+.tech-contact-closing > div > p {
+  max-width: 470px;
+  margin: 25px 0 0;
+  color: rgba(23, 23, 20, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.tech-contact-closing-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 54px;
+  margin-top: 32px;
+  padding: 0 24px;
+  border: 1px solid #171714;
+  border-radius: 40px;
+  background: #171714;
+  color: #f3f1eb;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.tech-contact-closing-button:hover {
+  background: transparent;
+  color: #171714;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-contact-hero,
+  .tech-contact-information,
+  .tech-contact-form-section,
+  .tech-contact-closing {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .tech-contact-hero-visual {
+    right: -8%;
+    width: 44vw;
+    opacity: 0.7;
+  }
+
+  .tech-contact-form-grid {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-contact-hero {
+    min-height: 640px;
+    padding-top: 85px;
+  }
+
+  .tech-contact-hero-inner {
+    min-height: 490px;
+  }
+
+  .tech-contact-hero-visual {
+    right: -15%;
+    width: 400px;
+    opacity: 0.2;
+  }
+
+  .tech-contact-info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tech-contact-form-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .tech-contact-form-intro {
+    position: static;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-contact-hero,
+  .tech-contact-information,
+  .tech-contact-form-section,
+  .tech-contact-closing {
+    padding-right: 21px;
+    padding-left: 21px;
+  }
+
+  .tech-contact-hero {
+    min-height: 620px;
+    padding-top: 75px;
+  }
+
+  .tech-contact-hero-inner {
+    min-height: 490px;
+  }
+
+  .tech-contact-hero-content h1 {
+    font-size: clamp(39px, 10vw, 53px);
+    letter-spacing: -2.8px;
+  }
+
+  .tech-contact-hero-content > p {
+    font-size: 12px;
+  }
+
+  .tech-contact-hero-visual {
+    right: -42%;
+    width: 340px;
+    opacity: 0.16;
+  }
+
+  .tech-contact-visual-core {
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+  }
+
+  .tech-contact-hero-bottom span {
+    font-size: 7px;
+  }
+
+  .tech-contact-information,
+  .tech-contact-form-section,
+  .tech-contact-closing {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .tech-contact-info-heading h2,
+  .tech-contact-form-intro h2 {
+    font-size: 40px;
+    letter-spacing: -2.5px;
+  }
+
+  .tech-contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    margin-top: 40px;
+  }
+
+  .tech-contact-info-card {
+    min-height: 165px;
+    padding: 24px;
+    border-radius: 19px;
+  }
+
+  .tech-contact-form-grid {
+    gap: 40px;
+  }
+
+  .tech-contact-form-card {
+    padding: 25px 20px;
+    border-radius: 21px;
+  }
+
+  .tech-contact-form-heading h3 {
+    font-size: 23px;
+  }
+
+  .tech-contact-form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .tech-contact-form {
+    gap: 19px;
+  }
+
+  .tech-contact-closing h2 {
+    font-size: 43px;
+    letter-spacing: -2.8px;
+  }
+
+  .tech-contact-closing > div > p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-contact-page *,
+  .tech-contact-page *::before,
+  .tech-contact-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

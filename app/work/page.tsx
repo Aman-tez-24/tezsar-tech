@@ -1,17 +1,12 @@
+import type { Metadata } from "next";
+import WorkPage from "@/components/work/WorkPage";
+
+export const metadata: Metadata = {
+  title: "Our Work",
+  description:
+    "Explore selected projects, digital experiences and technology solutions from TezSar Technology.",
+};
+
 export default function Page() {
-  return (
-    <main style={{
-      minHeight: "100vh",
-      padding: "140px 6%",
-      background: "#f3f1eb",
-      color: "#171714"
-    }}>
-      <h1 style={{ fontSize: "48px", fontWeight: 800 }}>
-        work
-      </h1>
-      <p style={{ marginTop: "20px", color: "#77746c" }}>
-        This page is under development.
-      </p>
-    </main>
-  );
+  return <WorkPage />;
 }

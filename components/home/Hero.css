@@ -1,0 +1,644 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — HERO
+========================================= */
+
+.tech-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 800px;
+  width: 100%;
+  overflow: hidden;
+  padding: 110px 64px 100px;
+  background: #171714;
+  color: #f3f1eb;
+  isolation: isolate;
+}
+
+.tech-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.tech-hero-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(rgba(243, 241, 235, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 241, 235, 0.07) 1px, transparent 1px);
+  background-size: 76px 76px;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 35%,
+    black 90%,
+    transparent
+  );
+}
+
+.tech-hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.tech-hero-glow-one {
+  top: -300px;
+  right: 2%;
+  width: 750px;
+  height: 750px;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.13),
+    transparent 68%
+  );
+}
+
+.tech-hero-glow-two {
+  bottom: -420px;
+  left: -200px;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.07),
+    transparent 68%
+  );
+}
+
+.tech-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.tech-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+}
+
+.tech-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 36px;
+  color: rgba(243, 241, 235, 0.55);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.tech-hero-eyebrow-line {
+  width: 30px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-hero-eyebrow-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #c8a96b;
+}
+
+.tech-hero-heading {
+  margin: 0;
+  color: #f3f1eb;
+  font-size: clamp(54px, 6.1vw, 88px);
+  font-weight: 800;
+  letter-spacing: -5.5px;
+  line-height: 1.08;
+}
+
+.tech-hero-heading span {
+  color: #c8a96b;
+}
+
+.tech-hero-description {
+  max-width: 530px;
+  margin: 30px 0 0;
+  color: rgba(243, 241, 235, 0.62);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+.tech-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 38px;
+}
+
+.tech-hero-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  min-height: 58px;
+  padding: 0 25px;
+  border: 1px solid #c8a96b;
+  border-radius: 100px;
+  background: #c8a96b;
+  color: #171714;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tech-hero-primary-button:hover {
+  transform: translateY(-3px);
+  border-color: #ddc28e;
+  background: #ddc28e;
+}
+
+.tech-hero-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 0 25px;
+  border: 1px solid rgba(243, 241, 235, 0.2);
+  border-radius: 100px;
+  color: #f3f1eb;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.tech-hero-secondary-button:hover {
+  border-color: #c8a96b;
+  background: rgba(200, 169, 107, 0.08);
+}
+
+.tech-hero-bottom-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 78px;
+  color: rgba(243, 241, 235, 0.38);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.tech-hero-note-line {
+  width: 34px;
+  height: 1px;
+  background: rgba(200, 169, 107, 0.7);
+}
+
+/* =========================================
+   ORBITAL VISUAL
+========================================= */
+
+.tech-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 570px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+.tech-hero-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(200, 169, 107, 0.19);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.tech-hero-orbit-outer {
+  width: 96%;
+  height: 96%;
+  border-style: dashed;
+  animation: tech-hero-orbit-rotate 70s linear infinite;
+}
+
+.tech-hero-orbit-inner {
+  width: 70%;
+  height: 70%;
+  border-color: rgba(243, 241, 235, 0.16);
+  animation: tech-hero-orbit-rotate 55s linear infinite reverse;
+}
+
+.tech-hero-visual-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.tech-hero-center-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(200, 169, 107, 0.48);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 169, 107, 0.11),
+    rgba(23, 23, 20, 0.15) 68%
+  );
+  box-shadow:
+    0 0 70px rgba(200, 169, 107, 0.09),
+    inset 0 0 45px rgba(200, 169, 107, 0.05);
+}
+
+.tech-hero-center-core {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 128px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #292820, #171714);
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.3);
+}
+
+.tech-hero-center-mark {
+  color: #c8a96b;
+  font-size: 76px;
+  font-weight: 800;
+  letter-spacing: -8px;
+  line-height: 1;
+  padding-right: 8px;
+}
+
+.tech-hero-center-label {
+  color: rgba(243, 241, 235, 0.56);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+}
+
+.tech-hero-orbit-item {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 17px;
+  border: 1px solid rgba(243, 241, 235, 0.12);
+  border-radius: 100px;
+  background: rgba(30, 30, 26, 0.86);
+  color: rgba(243, 241, 235, 0.78);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
+  backdrop-filter: blur(12px);
+}
+
+.tech-hero-orbit-number {
+  color: #c8a96b;
+  font-size: 10px;
+}
+
+.tech-hero-orbit-item-one {
+  top: 16%;
+  right: 4%;
+}
+
+.tech-hero-orbit-item-two {
+  bottom: 17%;
+  left: 1%;
+}
+
+.tech-hero-orbit-item-three {
+  right: 0;
+  bottom: 28%;
+}
+
+.tech-hero-orbit-point {
+  position: absolute;
+  z-index: 2;
+  width: 8px;
+  height: 8px;
+  border: 1px solid #c8a96b;
+  border-radius: 50%;
+  background: #c8a96b;
+  box-shadow: 0 0 18px rgba(200, 169, 107, 0.8);
+}
+
+.tech-hero-point-one {
+  top: 11%;
+  left: 29%;
+}
+
+.tech-hero-point-two {
+  top: 49%;
+  right: 1%;
+}
+
+.tech-hero-point-three {
+  bottom: 9%;
+  left: 47%;
+}
+
+@keyframes tech-hero-orbit-rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* =========================================
+   SCROLL INDICATOR & INDEX
+========================================= */
+
+.tech-hero-scroll {
+  position: absolute;
+  bottom: 34px;
+  left: 64px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(243, 241, 235, 0.42);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-hero-scroll:hover {
+  color: #c8a96b;
+}
+
+.tech-hero-index {
+  position: absolute;
+  right: 64px;
+  bottom: 34px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(243, 241, 235, 0.42);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tech-hero-index span:first-child {
+  color: #c8a96b;
+}
+
+.tech-hero-index-divider {
+  width: 28px;
+  height: 1px;
+  background: rgba(243, 241, 235, 0.25);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-hero {
+    min-height: 740px;
+    padding: 100px 40px 90px;
+  }
+
+  .tech-hero-inner {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 10px;
+  }
+
+  .tech-hero-heading {
+    font-size: clamp(54px, 6.5vw, 76px);
+    letter-spacing: -4px;
+  }
+
+  .tech-hero-visual {
+    max-width: 460px;
+  }
+
+  .tech-hero-center-ring {
+    width: 155px;
+    height: 155px;
+  }
+
+  .tech-hero-center-core {
+    width: 105px;
+    height: 105px;
+  }
+
+  .tech-hero-center-mark {
+    font-size: 62px;
+  }
+
+  .tech-hero-orbit-item {
+    padding: 11px 13px;
+    font-size: 7px;
+  }
+
+  .tech-hero-scroll {
+    left: 40px;
+  }
+
+  .tech-hero-index {
+    right: 40px;
+  }
+}
+
+@media (max-width: 760px) {
+  .tech-hero {
+    min-height: auto;
+    padding: 150px 28px 105px;
+  }
+
+  .tech-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .tech-hero-content {
+    max-width: 100%;
+  }
+
+  .tech-hero-eyebrow {
+    gap: 9px;
+    margin-bottom: 28px;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .tech-hero-heading {
+    font-size: clamp(48px, 10vw, 72px);
+    letter-spacing: -3.5px;
+    line-height: 1.1;
+  }
+
+  .tech-hero-description {
+    max-width: 500px;
+    margin-top: 24px;
+    font-size: 14px;
+  }
+
+  .tech-hero-actions {
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .tech-hero-primary-button,
+  .tech-hero-secondary-button {
+    min-height: 54px;
+    padding: 0 20px;
+    font-size: 11px;
+  }
+
+  .tech-hero-bottom-note {
+    margin-top: 42px;
+  }
+
+  .tech-hero-visual {
+    max-width: 440px;
+  }
+
+  .tech-hero-scroll {
+    bottom: 25px;
+    left: 28px;
+    font-size: 8px;
+  }
+
+  .tech-hero-index {
+    right: 28px;
+    bottom: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tech-hero {
+    padding: 135px 21px 100px;
+  }
+
+  .tech-hero-heading {
+    font-size: clamp(43px, 11vw, 56px);
+    letter-spacing: -2.8px;
+  }
+
+  .tech-hero-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .tech-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tech-hero-primary-button,
+  .tech-hero-secondary-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .tech-hero-visual {
+    max-width: 350px;
+  }
+
+  .tech-hero-center-ring {
+    width: 130px;
+    height: 130px;
+  }
+
+  .tech-hero-center-core {
+    width: 88px;
+    height: 88px;
+  }
+
+  .tech-hero-center-mark {
+    font-size: 52px;
+  }
+
+  .tech-hero-center-label {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+
+  .tech-hero-orbit-item {
+    gap: 6px;
+    padding: 9px 10px;
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+
+  .tech-hero-orbit-number {
+    font-size: 8px;
+  }
+
+  .tech-hero-orbit-item-one {
+    top: 12%;
+    right: -2%;
+  }
+
+  .tech-hero-orbit-item-two {
+    bottom: 13%;
+    left: -2%;
+  }
+
+  .tech-hero-orbit-item-three {
+    right: -3%;
+    bottom: 29%;
+  }
+
+  .tech-hero-scroll {
+    left: 21px;
+    gap: 7px;
+    font-size: 7px;
+  }
+
+  .tech-hero-index {
+    right: 21px;
+    gap: 7px;
+    font-size: 8px;
+  }
+
+  .tech-hero-index-divider {
+    width: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-hero-orbit {
+    animation: none;
+  }
+}

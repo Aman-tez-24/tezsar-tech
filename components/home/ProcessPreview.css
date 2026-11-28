@@ -1,0 +1,391 @@
+
+/* =========================================
+   TEZSAR TECHNOLOGY — PROCESS PREVIEW
+========================================= */
+
+.tech-process-preview {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 125px 64px 105px;
+  background: #f3f1eb;
+  color: #171714;
+}
+
+.tech-process-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.tech-process-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 90px;
+}
+
+.tech-process-heading-area {
+  max-width: 800px;
+}
+
+.tech-process-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  color: #8d7954;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-process-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #c8a96b;
+}
+
+.tech-process-heading {
+  margin: 0;
+  color: #171714;
+  font-size: clamp(45px, 5vw, 70px);
+  font-weight: 800;
+  letter-spacing: -3.8px;
+  line-height: 1.15;
+}
+
+.tech-process-heading span {
+  color: #a98a5d;
+}
+
+.tech-process-header-side {
+  max-width: 365px;
+  padding-bottom: 8px;
+}
+
+.tech-process-header-side p {
+  margin: 0;
+  color: rgba(23, 23, 20, 0.58);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.tech-process-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  color: #a98a5d;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tech-process-link:hover {
+  color: #171714;
+}
+
+.tech-process-link svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-process-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   PROCESS TIMELINE
+========================================= */
+
+.tech-process-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.tech-process-track {
+  position: absolute;
+  top: 23px;
+  right: 12.5%;
+  left: 12.5%;
+  height: 1px;
+  background: rgba(23, 23, 20, 0.15);
+}
+
+.tech-process-step {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.tech-process-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 43px;
+}
+
+.tech-process-step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  border: 1px solid rgba(23, 23, 20, 0.17);
+  border-radius: 50%;
+  background: #f3f1eb;
+  color: #a98a5d;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.tech-process-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  border: 1px solid rgba(200, 169, 107, 0.3);
+  border-radius: 15px;
+  background: rgba(200, 169, 107, 0.08);
+  color: #a98a5d;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.tech-process-step:hover .tech-process-step-icon {
+  border-color: #c8a96b;
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-process-step-subtitle {
+  color: #a98a5d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+.tech-process-step-content h3 {
+  margin: 12px 0 0;
+  color: #171714;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.tech-process-step-content p {
+  max-width: 260px;
+  margin: 13px 0 0;
+  color: rgba(23, 23, 20, 0.57);
+  font-size: 11px;
+  line-height: 1.95;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.tech-process-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 85px;
+  padding: 25px 28px;
+  border: 1px solid rgba(23, 23, 20, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.tech-process-bottom-copy {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.tech-process-bottom-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #171714;
+  color: #c8a96b;
+}
+
+.tech-process-bottom-copy p {
+  margin: 0;
+  color: rgba(23, 23, 20, 0.57);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.tech-process-bottom-copy p span {
+  color: #171714;
+  font-weight: 800;
+}
+
+.tech-process-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 19px;
+  border-radius: 30px;
+  background: #171714;
+  color: #f3f1eb;
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.tech-process-cta:hover {
+  background: #c8a96b;
+  color: #171714;
+}
+
+.tech-process-cta svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-process-cta:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .tech-process-preview {
+    padding: 105px 40px 90px;
+  }
+
+  .tech-process-header {
+    gap: 35px;
+  }
+
+  .tech-process-timeline {
+    gap: 16px;
+  }
+
+  .tech-process-step-content h3 {
+    font-size: 23px;
+  }
+
+  .tech-process-step-content p {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .tech-process-preview {
+    padding: 85px 28px 75px;
+  }
+
+  .tech-process-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 55px;
+  }
+
+  .tech-process-header-side {
+    max-width: 550px;
+  }
+
+  .tech-process-heading {
+    font-size: clamp(42px, 7vw, 58px);
+    letter-spacing: -3px;
+  }
+
+  .tech-process-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 45px;
+  }
+
+  .tech-process-track {
+    display: none;
+  }
+
+  .tech-process-step-top {
+    margin-bottom: 25px;
+  }
+
+  .tech-process-step-content p {
+    max-width: 320px;
+    font-size: 11px;
+  }
+
+  .tech-process-bottom {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tech-process-preview {
+    padding: 75px 21px 65px;
+  }
+
+  .tech-process-heading {
+    font-size: clamp(37px, 9vw, 48px);
+    letter-spacing: -2.5px;
+  }
+
+  .tech-process-timeline {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .tech-process-step {
+    padding-bottom: 28px;
+    border-bottom: 1px solid rgba(23, 23, 20, 0.12);
+  }
+
+  .tech-process-step:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .tech-process-step-top {
+    margin-bottom: 22px;
+  }
+
+  .tech-process-step-content h3 {
+    font-size: 24px;
+  }
+
+  .tech-process-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 45px;
+    padding: 22px;
+  }
+
+  .tech-process-bottom-copy {
+    align-items: flex-start;
+  }
+
+  .tech-process-cta {
+    width: 100%;
+    justify-content: center;
+  }
+}
